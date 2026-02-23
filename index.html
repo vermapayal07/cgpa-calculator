@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Calculator Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Calculator Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="top-bar">
+    <h2>🎓 Grade Calculator</h2>
+
+    <div class="controls">
+      <select id="mode">
+        <option value="sgpa">SGPA</option>
+        <option value="cgpa">CGPA</option>
+        <option value="percentage">Percentage</option>
+      </select>
+
+      <button id="darkToggle">🌙</button>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Credit</th>
+        <th>Grade</th>
+        <th>❌</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <div class="btn-group">
+    <button onclick="addRow()">+ Add</button>
+    <button onclick="calculate()">Calculate</button>
+    <button onclick="clearAll()" style="background:#ef4444;">Clear</button>
+  </div>
+
+  <div class="result-card">
+    <h3 id="result">0</h3>
+  </div>
+
+  <!-- 🎓 CGPA TRACKER -->
+  <hr>
+
+  <h3>Semester CGPA Tracker</h3>
+
+  <div class="cgpa-box">
+    <input type="number" id="semInput" placeholder="Enter Semester SGPA" step="0.01">
+    <button onclick="addSemester()">Add</button>
+  </div>
+
+  <ul id="semList"></ul>
+
+  <div class="result-card" id="cgpaResult">CGPA: 0</div>
+
+  <!-- 📊 PERFORMANCE ANALYTICS -->
+  <hr>
+
+  <h3>Performance Analytics</h3>
+  <canvas id="gradeChart"></canvas>
+
+</div>
+
+<!-- Chart Library -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Your Script -->
+<script src="script.js"></script>
+
+</body>
+</html>
